@@ -1,5 +1,5 @@
 # csgoon
-
+My first project ever. This shit sucks. Old.
 A CS2 C++ internal.
 
 ## Architecture
